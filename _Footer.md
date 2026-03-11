@@ -1,2 +1,2 @@
 ---
-*Guidelines werden automatisch aus dem [regenfass.brand](https://github.com/kieksme/regenfass.brand) Repository gespiegelt.*
+*Guidelines werden automatisch aus dem [regenfass.brand](https://github.com/ttnleipzig/regenfass-brand) Repository gespiegelt.*

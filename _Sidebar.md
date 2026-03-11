@@ -8,4 +8,4 @@
 - [Brand History](Brand-History)
 
 ---
-[Source Repository](https://github.com/kieksme/regenfass.brand)
+[Source Repository](https://github.com/ttnleipzig/regenfass-brand)

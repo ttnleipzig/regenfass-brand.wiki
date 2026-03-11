@@ -17,4 +17,4 @@ This wiki contains the brand guidelines for Regenfass. Use these guidelines to e
 
 ## Source
 
-The guidelines are automatically synced from the [regenfass.brand](https://github.com/kieksme/regenfass.brand) repository.
+The guidelines are automatically synced from the [regenfass.brand](https://github.com/ttnleipzig/regenfass-brand) repository.
